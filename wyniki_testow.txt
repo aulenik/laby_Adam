@@ -1,0 +1,57 @@
+test_csv_ok_with_aliases_and_decimal_comma (test_courier.LoaderTests.test_csv_ok_with_aliases_and_decimal_comma) ... ok
+test_error_mentions_row_number (test_courier.LoaderTests.test_error_mentions_row_number) ... ok
+test_generate_sample_roundtrip (test_courier.LoaderTests.test_generate_sample_roundtrip) ... ok
+test_id_optional (test_courier.LoaderTests.test_id_optional) ... ok
+test_parameters_validation (test_courier.LoaderTests.test_parameters_validation) ... ok
+test_rejects_bad_data (test_courier.LoaderTests.test_rejects_bad_data) ... ok
+test_sqlite (test_courier.LoaderTests.test_sqlite) ... ok
+test_capacity_forces_multiple_trips (test_courier.ModelTests.test_capacity_forces_multiple_trips) ... ok
+test_example_from_assignment (test_courier.ModelTests.test_example_from_assignment) ... ok
+test_large_random_instance_is_feasible (test_courier.ModelTests.test_large_random_instance_is_feasible) ... ok
+test_nothing_profitable_gives_empty_plan (test_courier.ModelTests.test_nothing_profitable_gives_empty_plan) ... ok
+test_time_limit_makes_far_packages_undeliverable (test_courier.ModelTests.test_time_limit_makes_far_packages_undeliverable) ... ok
+test_unprofitable_package_is_skipped (test_courier.ModelTests.test_unprofitable_package_is_skipped) ... ok
+test_matches_brute_force_on_small_instances (test_courier.OptimalityTests.test_matches_brute_force_on_small_instances) ... ok
+test_ka01_accepts_valid_data_and_parameters (test_acceptance.AcceptanceTests.test_ka01_accepts_valid_data_and_parameters) ... ok
+test_ka02_distance_3_4_is_5km (test_acceptance.AcceptanceTests.test_ka02_distance_3_4_is_5km) ... ok
+test_ka03_five_packages_three_trips (test_acceptance.AcceptanceTests.test_ka03_five_packages_three_trips) ... ok
+test_ka04_package_does_not_fit_in_time (test_acceptance.AcceptanceTests.test_ka04_package_does_not_fit_in_time) ... ok
+test_ka05_three_packages_reference_example (test_acceptance.AcceptanceTests.test_ka05_three_packages_reference_example) ... ok
+test_ka06_each_id_once (test_acceptance.AcceptanceTests.test_ka06_each_id_once) ... ok
+test_ka07_summary_and_graph (test_acceptance.AcceptanceTests.test_ka07_summary_and_graph) ... ok
+test_ka08_matches_exact_optimum (test_acceptance.AcceptanceTests.test_ka08_matches_exact_optimum) ... ok
+test_ka09_cli_does_not_crash_on_bad_input (test_acceptance.AcceptanceTests.test_ka09_cli_does_not_crash_on_bad_input) ... ok
+test_ka09_invalid_input_rejected_with_message (test_acceptance.AcceptanceTests.test_ka09_invalid_input_rejected_with_message) ... ok
+test_ka10_empty_plan (test_acceptance.AcceptanceTests.test_ka10_empty_plan) ... ok
+test_ka11_whole_process_without_code_changes (test_acceptance.AcceptanceTests.test_ka11_whole_process_without_code_changes) ... ok
+test_ka12_extra_metrics_and_status (test_acceptance.AcceptanceTests.test_ka12_extra_metrics_and_status) ... ok
+test_ka13_hundred_packages_under_30s (test_acceptance.AcceptanceTests.test_ka13_hundred_packages_under_30s) ... ok
+test_ka14_validator_rejects_invalid_plans (test_acceptance.AcceptanceTests.test_ka14_validator_rejects_invalid_plans) ... ok
+test_ka15_precision_and_format (test_acceptance.AcceptanceTests.test_ka15_precision_and_format) ... ok
+test_ka16_two_algorithms_same_model (test_acceptance.AcceptanceTests.test_ka16_two_algorithms_same_model) ... ok
+test_cli_rejects_bad_plan_before_writing_files (test_regression.ValidatorRegressionTests.test_cli_rejects_bad_plan_before_writing_files) ... ok
+test_cli_report_contains_comparison (test_regression.ValidatorRegressionTests.test_cli_report_contains_comparison) ... ok
+test_incorrect_leg_and_nan_are_rejected (test_regression.ValidatorRegressionTests.test_incorrect_leg_and_nan_are_rejected) ... ok
+test_independent_recalculation_of_metrics (test_regression.ValidatorRegressionTests.test_independent_recalculation_of_metrics) ... ok
+test_partition_must_be_exact_not_only_count (test_regression.ValidatorRegressionTests.test_partition_must_be_exact_not_only_count) ... ok
+test_source_premiums_and_coordinates_are_verified (test_regression.ValidatorRegressionTests.test_source_premiums_and_coordinates_are_verified) ... ok
+test_underreported_time_cannot_hide_time_violation (test_regression.ValidatorRegressionTests.test_underreported_time_cannot_hide_time_violation) ... ok
+test_change_in_solver_settings_marks_result_stale (test_app.AppTests.test_change_in_solver_settings_marks_result_stale) ... 2026-12-20 09:12:07.857 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_changing_parameter_marks_result_stale_and_rerun_updates (test_app.AppTests.test_changing_parameter_marks_result_stale_and_rerun_updates) ... 2026-12-20 09:12:12.216 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_default_run_shows_results (test_app.AppTests.test_default_run_shows_results) ... 2026-12-20 09:12:15.928 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_edited_table_is_used_and_validated (test_app.AppTests.test_edited_table_is_used_and_validated) ... 2026-12-20 09:12:17.547 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-20 09:12:17.726 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-20 09:12:17.727 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-20 09:12:18.363 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-20 09:12:18.363 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_invalid_plan_not_published (test_app.AppTests.test_invalid_plan_not_published) ... 2026-12-20 09:12:18.862 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 14.045s
+
+OK

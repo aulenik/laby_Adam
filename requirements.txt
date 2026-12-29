@@ -1,0 +1,4 @@
+matplotlib
+openpyxl
+streamlit
+pandas

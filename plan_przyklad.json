@@ -1,0 +1,420 @@
+{
+  "parametry": {
+    "b": 6.5,
+    "c": 8.0,
+    "g": 8.0,
+    "m": 10,
+    "v": 50.0,
+    "d": 5.0
+  },
+  "podsumowanie": {
+    "paczek_w_danych": 40,
+    "paczek_dostarczonych": 37,
+    "liczba_kursow": 4,
+    "dystans_km": 241.3248,
+    "paliwo_litry": 19.306,
+    "koszt_paliwa_zl": 125.49,
+    "czas_pracy_min": 474.59,
+    "suma_premii_zl": 2096.74,
+    "zysk_zl": 1971.25,
+    "niewykorzystany_czas_min": 5.41,
+    "status": "przybliżone (heurystyka; optimum nie zostało udowodnione)",
+    "algorytm": "wyżarzanie + przeszukiwanie lokalne",
+    "czas_obliczen_s": 0.546
+  },
+  "kursy": [
+    {
+      "numer": 1,
+      "start_min": 0.0,
+      "koniec_min": 144.8,
+      "dystans_km": 78.9976,
+      "powrot_do_magazynu_km": 17.4929,
+      "czas_jazdy_min": 94.8,
+      "czas_doreczen_min": 50.0,
+      "paliwo_litry": 6.3198,
+      "koszt_paliwa_zl": 41.08,
+      "premie_zl": 624.59,
+      "zysk_zl": 583.51,
+      "trasa": [
+        {
+          "adres": [
+            15,
+            16
+          ],
+          "odcinek_km": 21.9317,
+          "paczki": [
+            {
+              "id": "22",
+              "premia": 56.23
+            },
+            {
+              "id": "36",
+              "premia": 63.61
+            }
+          ]
+        },
+        {
+          "adres": [
+            16,
+            18
+          ],
+          "odcinek_km": 2.2361,
+          "paczki": [
+            {
+              "id": "14",
+              "premia": 64.29
+            }
+          ]
+        },
+        {
+          "adres": [
+            24,
+            26
+          ],
+          "odcinek_km": 11.3137,
+          "paczki": [
+            {
+              "id": "12",
+              "premia": 58.16
+            },
+            {
+              "id": "37",
+              "premia": 68.9
+            }
+          ]
+        },
+        {
+          "adres": [
+            25,
+            25
+          ],
+          "odcinek_km": 1.4142,
+          "paczki": [
+            {
+              "id": "2",
+              "premia": 66.21
+            }
+          ]
+        },
+        {
+          "adres": [
+            28,
+            26
+          ],
+          "odcinek_km": 3.1623,
+          "paczki": [
+            {
+              "id": "16",
+              "premia": 56.89
+            },
+            {
+              "id": "35",
+              "premia": 73.19
+            }
+          ]
+        },
+        {
+          "adres": [
+            21,
+            18
+          ],
+          "odcinek_km": 10.6301,
+          "paczki": [
+            {
+              "id": "28",
+              "premia": 60.99
+            }
+          ]
+        },
+        {
+          "adres": [
+            15,
+            9
+          ],
+          "odcinek_km": 10.8167,
+          "paczki": [
+            {
+              "id": "4",
+              "premia": 56.12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numer": 2,
+      "start_min": 144.8,
+      "koniec_min": 276.07,
+      "dystans_km": 67.7238,
+      "powrot_do_magazynu_km": 17.4929,
+      "czas_jazdy_min": 81.27,
+      "czas_doreczen_min": 50.0,
+      "paliwo_litry": 5.4179,
+      "koszt_paliwa_zl": 35.22,
+      "premie_zl": 604.8,
+      "zysk_zl": 569.58,
+      "trasa": [
+        {
+          "adres": [
+            25,
+            3
+          ],
+          "odcinek_km": 25.1794,
+          "paczki": [
+            {
+              "id": "20",
+              "premia": 63.49
+            }
+          ]
+        },
+        {
+          "adres": [
+            26,
+            7
+          ],
+          "odcinek_km": 4.1231,
+          "paczki": [
+            {
+              "id": "39",
+              "premia": 68.02
+            }
+          ]
+        },
+        {
+          "adres": [
+            25,
+            15
+          ],
+          "odcinek_km": 8.0623,
+          "paczki": [
+            {
+              "id": "7",
+              "premia": 70.78
+            },
+            {
+              "id": "9",
+              "premia": 74.18
+            },
+            {
+              "id": "21",
+              "premia": 56.23
+            },
+            {
+              "id": "38",
+              "premia": 45.16
+            },
+            {
+              "id": "40",
+              "premia": 60.36
+            }
+          ]
+        },
+        {
+          "adres": [
+            17,
+            8
+          ],
+          "odcinek_km": 10.6301,
+          "paczki": [
+            {
+              "id": "5",
+              "premia": 60.21
+            },
+            {
+              "id": "32",
+              "premia": 60.15
+            }
+          ]
+        },
+        {
+          "adres": [
+            15,
+            9
+          ],
+          "odcinek_km": 2.2361,
+          "paczki": [
+            {
+              "id": "11",
+              "premia": 46.22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numer": 3,
+      "start_min": 276.07,
+      "koniec_min": 400.75,
+      "dystans_km": 62.2396,
+      "powrot_do_magazynu_km": 24.4131,
+      "czas_jazdy_min": 74.69,
+      "czas_doreczen_min": 50.0,
+      "paliwo_litry": 4.9792,
+      "koszt_paliwa_zl": 32.36,
+      "premie_zl": 577.55,
+      "zysk_zl": 545.19,
+      "trasa": [
+        {
+          "adres": [
+            4,
+            16
+          ],
+          "odcinek_km": 16.4924,
+          "paczki": [
+            {
+              "id": "8",
+              "premia": 52.09
+            },
+            {
+              "id": "23",
+              "premia": 53.14
+            }
+          ]
+        },
+        {
+          "adres": [
+            5,
+            19
+          ],
+          "odcinek_km": 3.1623,
+          "paczki": [
+            {
+              "id": "30",
+              "premia": 48.64
+            }
+          ]
+        },
+        {
+          "adres": [
+            13,
+            22
+          ],
+          "odcinek_km": 8.544,
+          "paczki": [
+            {
+              "id": "25",
+              "premia": 55.36
+            }
+          ]
+        },
+        {
+          "adres": [
+            16,
+            25
+          ],
+          "odcinek_km": 4.2426,
+          "paczki": [
+            {
+              "id": "10",
+              "premia": 73.71
+            },
+            {
+              "id": "15",
+              "premia": 57.42
+            },
+            {
+              "id": "24",
+              "premia": 70.82
+            },
+            {
+              "id": "34",
+              "premia": 55.93
+            }
+          ]
+        },
+        {
+          "adres": [
+            14,
+            20
+          ],
+          "odcinek_km": 5.3852,
+          "paczki": [
+            {
+              "id": "18",
+              "premia": 51.73
+            },
+            {
+              "id": "29",
+              "premia": 58.71
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numer": 4,
+      "start_min": 400.75,
+      "koniec_min": 474.59,
+      "dystans_km": 32.3637,
+      "powrot_do_magazynu_km": 1.4142,
+      "czas_jazdy_min": 38.84,
+      "czas_doreczen_min": 35.0,
+      "paliwo_litry": 2.5891,
+      "koszt_paliwa_zl": 16.83,
+      "premie_zl": 289.8,
+      "zysk_zl": 272.97,
+      "trasa": [
+        {
+          "adres": [
+            9,
+            4
+          ],
+          "odcinek_km": 9.8489,
+          "paczki": [
+            {
+              "id": "3",
+              "premia": 49.61
+            },
+            {
+              "id": "13",
+              "premia": 39.45
+            },
+            {
+              "id": "27",
+              "premia": 42.92
+            }
+          ]
+        },
+        {
+          "adres": [
+            8,
+            12
+          ],
+          "odcinek_km": 8.0623,
+          "paczki": [
+            {
+              "id": "1",
+              "premia": 47.61
+            },
+            {
+              "id": "17",
+              "premia": 49.62
+            }
+          ]
+        },
+        {
+          "adres": [
+            1,
+            1
+          ],
+          "odcinek_km": 13.0384,
+          "paczki": [
+            {
+              "id": "26",
+              "premia": 25.78
+            },
+            {
+              "id": "31",
+              "premia": 34.81
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "niedostarczone": [
+    "6",
+    "19",
+    "33"
+  ]
+}

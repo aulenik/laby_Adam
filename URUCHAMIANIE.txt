@@ -1,0 +1,24 @@
+WINDOWS:
+
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+python -m streamlit run app.py
+
+macOS/Linux:
+
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python -m streamlit run app.py
+
+
+http://localhost:8501
+
+
+(Kolejne uruchomienia, jak będziesz w venv i zainstalujesz pliki z requirements.txt:
+
+source .venv/bin/activate
+python -m streamlit run app.py
+
+)

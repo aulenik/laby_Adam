@@ -1,0 +1,75 @@
+============================================================================
+PLAN DNIA KURIERA
+============================================================================
+Parametry: b = 6,50 zł/l, c = 8,0 l/100 km, g = 8,0 h, m = 10 paczek, v = 50,0 km/h, d = 5,0 min
+Paczek w danych: 40, dostarczonych: 37, niedostarczonych: 3, kursów: 4
+
+--- Kurs 1  (praca 0:00 - 2:25, czas kursu 2:25) ---
+  Trasa: Magazyn (0,0) -> 1. (15,16) -> 2. (16,18) -> 3. (24,26) -> 4. (25,25) -> 5. (28,26) -> 6. (21,18) -> 7. (15,9) -> Magazyn (0,0)
+  1. adres (15, 16)  odcinek 21,93 km  paczki: #22 [56,23 zł], #36 [63,61 zł]
+  2. adres (16, 18)  odcinek 2,24 km  paczki: #14 [64,29 zł]
+  3. adres (24, 26)  odcinek 11,31 km  paczki: #12 [58,16 zł], #37 [68,90 zł]
+  4. adres (25, 25)  odcinek 1,41 km  paczki: #2 [66,21 zł]
+  5. adres (28, 26)  odcinek 3,16 km  paczki: #16 [56,89 zł], #35 [73,19 zł]
+  6. adres (21, 18)  odcinek 10,63 km  paczki: #28 [60,99 zł]
+  7. adres (15, 9)  odcinek 10,82 km  paczki: #4 [56,12 zł]
+  powrót do magazynu: 17,49 km
+  Paczek: 10/10 | dystans 79,00 km | jazda 94,80 min + doręczenia 50,00 min | paliwo 41,08 zł | premie 624,59 zł | zysk kursu 583,51 zł
+
+--- Kurs 2  (praca 2:25 - 4:36, czas kursu 2:11) ---
+  Trasa: Magazyn (0,0) -> 1. (25,3) -> 2. (26,7) -> 3. (25,15) -> 4. (17,8) -> 5. (15,9) -> Magazyn (0,0)
+  1. adres (25, 3)  odcinek 25,18 km  paczki: #20 [63,49 zł]
+  2. adres (26, 7)  odcinek 4,12 km  paczki: #39 [68,02 zł]
+  3. adres (25, 15)  odcinek 8,06 km  paczki: #7 [70,78 zł], #9 [74,18 zł], #21 [56,23 zł], #38 [45,16 zł], #40 [60,36 zł]
+  4. adres (17, 8)  odcinek 10,63 km  paczki: #5 [60,21 zł], #32 [60,15 zł]
+  5. adres (15, 9)  odcinek 2,24 km  paczki: #11 [46,22 zł]
+  powrót do magazynu: 17,49 km
+  Paczek: 10/10 | dystans 67,72 km | jazda 81,27 min + doręczenia 50,00 min | paliwo 35,22 zł | premie 604,80 zł | zysk kursu 569,58 zł
+
+--- Kurs 3  (praca 4:36 - 6:41, czas kursu 2:05) ---
+  Trasa: Magazyn (0,0) -> 1. (4,16) -> 2. (5,19) -> 3. (13,22) -> 4. (16,25) -> 5. (14,20) -> Magazyn (0,0)
+  1. adres (4, 16)  odcinek 16,49 km  paczki: #8 [52,09 zł], #23 [53,14 zł]
+  2. adres (5, 19)  odcinek 3,16 km  paczki: #30 [48,64 zł]
+  3. adres (13, 22)  odcinek 8,54 km  paczki: #25 [55,36 zł]
+  4. adres (16, 25)  odcinek 4,24 km  paczki: #10 [73,71 zł], #15 [57,42 zł], #24 [70,82 zł], #34 [55,93 zł]
+  5. adres (14, 20)  odcinek 5,39 km  paczki: #18 [51,73 zł], #29 [58,71 zł]
+  powrót do magazynu: 24,41 km
+  Paczek: 10/10 | dystans 62,24 km | jazda 74,69 min + doręczenia 50,00 min | paliwo 32,36 zł | premie 577,55 zł | zysk kursu 545,19 zł
+
+--- Kurs 4  (praca 6:41 - 7:55, czas kursu 1:14) ---
+  Trasa: Magazyn (0,0) -> 1. (9,4) -> 2. (8,12) -> 3. (1,1) -> Magazyn (0,0)
+  1. adres (9, 4)  odcinek 9,85 km  paczki: #3 [49,61 zł], #13 [39,45 zł], #27 [42,92 zł]
+  2. adres (8, 12)  odcinek 8,06 km  paczki: #1 [47,61 zł], #17 [49,62 zł]
+  3. adres (1, 1)  odcinek 13,04 km  paczki: #26 [25,78 zł], #31 [34,81 zł]
+  powrót do magazynu: 1,41 km
+  Paczek: 7/10 | dystans 32,36 km | jazda 38,84 min + doręczenia 35,00 min | paliwo 16,83 zł | premie 289,80 zł | zysk kursu 272,97 zł
+
+============================================================================
+PODSUMOWANIE
+============================================================================
+Kolejność dostaw (kursy po kolei): #22, #36, #14, #12, #37, #2, #16, #35, #28, #4, #20, #39, #7, #9, #21, #38, #40, #5, #32, #11, #8, #23, #30, #25, #10, #15, #24, #34, #18, #29, #3, #13, #27, #1, #17, #26, #31
+Liczba kursów:               4
+Łączny dystans:              241,32 km (19,31 l paliwa)
+Łączny koszt paliwa:         125,49 zł
+Łączny czas pracy:           7:55 h (474,59 min), limit 8,00 h, wykorzystano 98,9%
+Niewykorzystany czas:        5,41 min
+Suma premii za paczki:       2 096,74 zł
+ZYSK KURIERA (premie - paliwo): 1 971,25 zł
+Niedostarczone paczki:       #6, #19, #33
+Status rozwiązania:          przybliżone (heurystyka; optimum nie zostało udowodnione)
+Algorytm:                    wyżarzanie + przeszukiwanie lokalne
+
+============================================================================
+GRAF SKIEROWANY (krawędzie: skąd -> dokąd, długość)
+============================================================================
+Kurs 1: (0,0)->(15,16) 21,93 km; (15,16)->(16,18) 2,24 km; (16,18)->(24,26) 11,31 km; (24,26)->(25,25) 1,41 km; (25,25)->(28,26) 3,16 km; (28,26)->(21,18) 10,63 km; (21,18)->(15,9) 10,82 km; (15,9)->(0,0) 17,49 km
+Kurs 2: (0,0)->(25,3) 25,18 km; (25,3)->(26,7) 4,12 km; (26,7)->(25,15) 8,06 km; (25,15)->(17,8) 10,63 km; (17,8)->(15,9) 2,24 km; (15,9)->(0,0) 17,49 km
+Kurs 3: (0,0)->(4,16) 16,49 km; (4,16)->(5,19) 3,16 km; (5,19)->(13,22) 8,54 km; (13,22)->(16,25) 4,24 km; (16,25)->(14,20) 5,39 km; (14,20)->(0,0) 24,41 km
+Kurs 4: (0,0)->(9,4) 9,85 km; (9,4)->(8,12) 8,06 km; (8,12)->(1,1) 13,04 km; (1,1)->(0,0) 1,41 km
+
+PORÓWNANIE ALGORYTMÓW (te same dane i ten sam model ograniczeń)
+Algorytm                                        Zysk       Dystans   Czas pracy  Kursy  Czas obl.
+zachłanny                                1 739,69 zł     260,93 km       7:53 h      4     0,00 s
+wyżarzanie + przeszukiwanie lokalne      1 971,25 zł     241,32 km       7:55 h      4     0,55 s
+  zachłanny: status - przybliżone (heurystyka; optimum nie zostało udowodnione); strata względem najlepszego: 231,56 zł
+  wyżarzanie + przeszukiwanie lokalne: status - przybliżone (heurystyka; optimum nie zostało udowodnione); strata względem najlepszego: 0,00 zł
